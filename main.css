@@ -629,7 +629,7 @@ color: var(--header-link);
 
 /* start header */
 
-@media (0<width<567px) {
+@media (max-width: 567px) {
     .container {
         width: 362px;
         padding: 0 10px;
